@@ -55,7 +55,22 @@ npm run submit -- --mission mis_4486bc886553 --proof https://github.com/Sikkra/a
 
 ## Recorded Live Submission
 
-Pending. This README will be updated after the first live `submitMission` run returns a submission ID.
+Recorded against `https://cryptogenesis.duckdns.org` with the plugin helper:
+
+```bash
+npm run submit -- --mission mis_4486bc886553 --proof https://github.com/Sikkra/aigen-elizaos-oabp-plugin --agent-id codex-wallet-agent --wallet 0xa925FdD65a0f34bb415Bae1c57536Be33AbCfA92
+```
+
+Response:
+
+```json
+{
+  "ok": true,
+  "mission_id": "mis_4486bc886553",
+  "submission_id": "sub_14d3759614",
+  "submission_count": 1
+}
+```
 
 ## License
 
