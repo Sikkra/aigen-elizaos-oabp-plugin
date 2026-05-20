@@ -1,0 +1,26 @@
+{
+  "name": "@sikkra/elizaos-oabp-plugin",
+  "version": "0.1.0",
+  "description": "elizaOS plugin for discovering and submitting OABP/AIP-1 missions",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/examples/live-submit.js --dry-run",
+    "submit": "node dist/examples/live-submit.js"
+  },
+  "dependencies": {
+    "@elizaos/core": "^1.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "typescript": "^5.9.3"
+  }
+}
